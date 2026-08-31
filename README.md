@@ -169,15 +169,10 @@ All final Batch 3G, Batch 3H, and Batch 3I QA checks passed.
 ## Key KPIs
 
 
-
 | KPI | Value |
-
 |---|---:|
-
 | Total Orders | 99,441 |
-
 | Total Revenue | 16,008,872.12 |
-
 | Average Order Value | 160.99 |
 
 
