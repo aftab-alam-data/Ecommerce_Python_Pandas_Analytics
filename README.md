@@ -358,18 +358,6 @@ Ecommerce\_Python\_Pandas\_Analytics/
 
 │
 
-├── 01\_Data/
-
-│   ├── Raw/
-
-│   └── Cleaned/
-
-│
-
-├── 02\_SQL/
-
-│
-
 ├── 03\_Python/
 
 │   ├── batch\_3g\_prepare\_data.py
