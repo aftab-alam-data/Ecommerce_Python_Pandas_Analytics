@@ -1,8 +1,8 @@
-\# E-Commerce Sales \& Customer Analytics — Python
+# E-Commerce Sales & Customer Analytics — Python
 
 
 
-\## Project Overview
+## Project Overview
 
 
 
@@ -14,7 +14,7 @@ The workflow focuses on data preparation, relational joins, data-quality validat
 
 
 
-\## Business Objective
+## Business Objective
 
 
 
@@ -22,23 +22,23 @@ The objective is to understand:
 
 
 
-\- Overall order volume and revenue
+- Overall order volume and revenue
 
-\- Average Order Value (AOV)
+- Average Order Value (AOV)
 
-\- Monthly sales and order trends
+- Monthly sales and order trends
 
-\- Customer distribution by state
+- Customer distribution by state
 
-\- Order-status distribution
+- Order-status distribution
 
-\- Delivery performance against estimated dates
+- Delivery performance against estimated dates
 
-\- Key business insights from the analyzed data
+- Key business insights from the analyzed data
 
 
 
-\## Dataset
+## Dataset
 
 
 
@@ -46,53 +46,53 @@ The analysis uses an e-commerce dataset containing approximately 99K orders and 
 
 
 
-\### Raw Data Tables
+### Raw Data Tables
 
 
 
-\- Customers
+- Customers
 
-\- Orders
+- Orders
 
-\- Order Items
+- Order Items
 
-\- Payments
+- Payments
 
-\- Reviews
+- Reviews
 
-\- Products
+- Products
 
-\- Sellers
+- Sellers
 
-\- Product Category Translation
-
-
-
-\## Tools \& Technologies
+- Product Category Translation
 
 
 
-\- Python
-
-\- Pandas
-
-\- NumPy
-
-\- Matplotlib
-
-\- CSV
-
-\- Data Validation / QA
-
-\- Git / GitHub
+## Tools & Technologies
 
 
 
-\## Project Workflow
+- Python
+
+- Pandas
+
+- NumPy
+
+- Matplotlib
+
+- CSV
+
+- Data Validation / QA
+
+- Git / GitHub
 
 
 
-\### 1. Data Loading
+## Project Workflow
+
+
+
+### 1. Data Loading
 
 
 
@@ -100,7 +100,7 @@ Raw CSV datasets were loaded into Pandas DataFrames and their row counts and str
 
 
 
-\### 2. Data Preparation
+### 2. Data Preparation
 
 
 
@@ -112,25 +112,25 @@ Key preparation steps included:
 
 
 
-\- Data type conversion
+- Data type conversion
 
-\- Timestamp handling
+- Timestamp handling
 
-\- Payment aggregation at order level
+- Payment aggregation at order level
 
-\- Customer-level joins
+- Customer-level joins
 
-\- Product and translation joins
+- Product and translation joins
 
-\- Review validation
+- Review validation
 
-\- Duplicate and grain checks
+- Duplicate and grain checks
 
-\- Chronology checks
+- Chronology checks
 
 
 
-\### 3. Data Quality \& Validation
+### 3. Data Quality & Validation
 
 
 
@@ -142,23 +142,23 @@ Validated areas include:
 
 
 
-\- Order grain uniqueness
+- Order grain uniqueness
 
-\- Customer cardinality
+- Customer cardinality
 
-\- Product cardinality
+- Product cardinality
 
-\- Translation join preservation
+- Translation join preservation
 
-\- Payment aggregation reconciliation
+- Payment aggregation reconciliation
 
-\- Review grain uniqueness
+- Review grain uniqueness
 
-\- Order-item row preservation
+- Order-item row preservation
 
-\- Double-counting protection
+- Double-counting protection
 
-\- KPI reconciliation
+- KPI reconciliation
 
 
 
@@ -166,7 +166,7 @@ All final Batch 3G, Batch 3H, and Batch 3I QA checks passed.
 
 
 
-\## Key KPIs
+## Key KPIs
 
 
 
@@ -182,11 +182,11 @@ All final Batch 3G, Batch 3H, and Batch 3I QA checks passed.
 
 
 
-\### KPI Definitions
+### KPI Definitions
 
 
 
-\*\*Total Orders\*\*
+**Total Orders**
 
 
 
@@ -194,7 +194,7 @@ Count of unique orders in the analysis-ready Order View.
 
 
 
-\*\*Total Revenue\*\*
+**Total Revenue**
 
 
 
@@ -202,7 +202,7 @@ Sum of aggregated payment value at the order level.
 
 
 
-\*\*Average Order Value\*\*
+**Average Order Value**
 
 
 
@@ -210,29 +210,29 @@ Total revenue divided by unique orders.
 
 
 
-\## Business Insights
+## Business Insights
 
 
 
-\- The dataset contains \*\*99,441 unique orders\*\* with total revenue of \*\*16,008,872.12\*\*.
+- The dataset contains **99,441 unique orders** with total revenue of **16,008,872.12**.
 
-\- Average Order Value is \*\*160.99\*\*.
+- Average Order Value is **160.99**.
 
-\- \*\*SP\*\* is the highest-order customer state with \*\*41,746 orders\*\*, representing \*\*41.98%\*\* of all orders.
+- **SP** is the highest-order customer state with **41,746 orders**, representing **41.98%** of all orders.
 
-\- \*\*96,478 orders\*\* have a delivered status, representing \*\*97.02%\*\* of all orders.
+- **96,478 orders** have a delivered status, representing **97.02%** of all orders.
 
-\- Comparing the first and last available months, order volume changed by \*\*0.00%\*\*.
+- Comparing the first and last available months, order volume changed by **0.00%**.
 
-\- Comparing the first and last available months, revenue changed by \*\*133.77%\*\*.
+- Comparing the first and last available months, revenue changed by **133.77%**.
 
-\- Among orders with both actual and estimated delivery dates, \*\*8.11%\*\* were delivered after the estimated date.
+- Among orders with both actual and estimated delivery dates, **8.11%** were delivered after the estimated date.
 
-\- Average delivery variance versus the estimated date was \*\*-11.18 days\*\*.
+- Average delivery variance versus the estimated date was **-11.18 days**.
 
 
 
-\## Visualizations
+## Visualizations
 
 
 
@@ -240,17 +240,17 @@ The project generates six business-focused visualizations:
 
 
 
-1\. Monthly Order Volume
+1. Monthly Order Volume
 
-2\. Monthly Revenue
+2. Monthly Revenue
 
-3\. Monthly Average Order Value
+3. Monthly Average Order Value
 
-4\. Top 10 Customer States
+4. Top 10 Customer States
 
-5\. Order Status Distribution
+5. Order Status Distribution
 
-6\. Delivery Performance
+6. Delivery Performance
 
 
 
@@ -258,11 +258,11 @@ Charts are stored in:
 
 
 
-`04\_Visualizations/`
+`04_Visualizations/`
 
 
 
-\## Project Documentation
+## Project Documentation
 
 
 
@@ -270,17 +270,17 @@ The analysis generates the following supporting datasets and documentation:
 
 
 
-\- `KPI\_Summary.csv`
+- `KPI_Summary.csv`
 
-\- `Monthly\_KPI\_Analysis.csv`
+- `Monthly_KPI_Analysis.csv`
 
-\- `State\_Order\_Analysis.csv`
+- `State_Order_Analysis.csv`
 
-\- `Order\_Status\_Analysis.csv`
+- `Order_Status_Analysis.csv`
 
-\- `Delivery\_Performance\_Analysis.csv`
+- `Delivery_Performance_Analysis.csv`
 
-\- `Business\_Insights.txt`
+- `Business_Insights.txt`
 
 
 
@@ -288,11 +288,11 @@ These files are stored in:
 
 
 
-`05\_Project\_Documentation/`
+`05_Project_Documentation/`
 
 
 
-\## Data Model / Analysis Views
+## Data Model / Analysis Views
 
 
 
@@ -300,17 +300,17 @@ The project creates analysis-ready views including:
 
 
 
-\- Order View
+- Order View
 
-\- Order Item View
+- Order Item View
 
-\- Customer View
+- Customer View
 
-\- Product View
+- Product View
 
-\- Payment Order View
+- Payment Order View
 
-\- Review View
+- Review View
 
 
 
@@ -318,7 +318,7 @@ The views were validated for correct grain and join behavior before KPI and visu
 
 
 
-\## Quality Assurance Summary
+## Quality Assurance Summary
 
 
 
@@ -326,77 +326,77 @@ Final validation confirmed:
 
 
 
-\- Payment total reconciliation: \*\*PASS\*\*
+- Payment total reconciliation: **PASS**
 
-\- Order View grain: \*\*PASS\*\*
+- Order View grain: **PASS**
 
-\- Order-item grain preservation: \*\*PASS\*\*
+- Order-item grain preservation: **PASS**
 
-\- Customer grain uniqueness: \*\*PASS\*\*
+- Customer grain uniqueness: **PASS**
 
-\- Product grain uniqueness: \*\*PASS\*\*
+- Product grain uniqueness: **PASS**
 
-\- Review grain uniqueness: \*\*PASS\*\*
+- Review grain uniqueness: **PASS**
 
-\- Double-counting protection: \*\*PASS\*\*
+- Double-counting protection: **PASS**
 
-\- KPI validation: \*\*PASS\*\*
+- KPI validation: **PASS**
 
-\- Chart generation: \*\*PASS\*\*
+- Chart generation: **PASS**
 
-\- Business insights generation: \*\*PASS\*\*
+- Business insights generation: **PASS**
 
 
 
-\## Project Structure
+## Project Structure
 
 
 
 ```text
 
-Ecommerce\_Python\_Pandas\_Analytics/
+Ecommerce_Python_Pandas_Analytics/
 
 │
 
-├── 03\_Python/
+├── 03_Python/
 
-│   ├── batch\_3g\_prepare\_data.py
+│   ├── batch_3g_prepare_data.py
 
-│   ├── batch\_3h\_kpis.py
+│   ├── batch_3h_kpis.py
 
-│   └── batch\_3i\_charts\_insights.py
-
-│
-
-├── 04\_Visualizations/
-
-│   ├── monthly\_order\_volume.png
-
-│   ├── monthly\_revenue.png
-
-│   ├── monthly\_average\_order\_value.png
-
-│   ├── top\_10\_customer\_states.png
-
-│   ├── order\_status\_distribution.png
-
-│   └── delivery\_performance.png
+│   └── batch_3i_charts_insights.py
 
 │
 
-├── 05\_Project\_Documentation/
+├── 04_Visualizations/
 
-│   ├── KPI\_Summary.csv
+│   ├── monthly_order_volume.png
 
-│   ├── Monthly\_KPI\_Analysis.csv
+│   ├── monthly_revenue.png
 
-│   ├── State\_Order\_Analysis.csv
+│   ├── monthly_average_order_value.png
 
-│   ├── Order\_Status\_Analysis.csv
+│   ├── top_10_customer_states.png
 
-│   ├── Delivery\_Performance\_Analysis.csv
+│   ├── order_status_distribution.png
 
-│   └── Business\_Insights.txt
+│   └── delivery_performance.png
+
+│
+
+├── 05_Project_Documentation/
+
+│   ├── KPI_Summary.csv
+
+│   ├── Monthly_KPI_Analysis.csv
+
+│   ├── State_Order_Analysis.csv
+
+│   ├── Order_Status_Analysis.csv
+
+│   ├── Delivery_Performance_Analysis.csv
+
+│   └── Business_Insights.txt
 
 │
 
