@@ -1,0 +1,4 @@
+KPI,Value,Grain,Source
+Total Orders,99441.0,Order,Order View
+Total Revenue,16008872.12,Order,Payment Order View
+Average Order Value,160.99,Order,Order View + Payment Order View

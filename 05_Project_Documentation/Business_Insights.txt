@@ -1,0 +1,20 @@
+ECOMMERCE PYTHON/PANDAS ANALYSIS
+BATCH 3I — BUSINESS INSIGHTS
+============================================================
+
+1. The dataset contains 99,441 unique orders with total revenue of 16,008,872.12.
+
+2. Average Order Value is 160.99, calculated as total revenue divided by unique orders.
+
+3. The highest-order customer state is SP, with 41,746 orders (41.98% of all orders).
+
+4. 96,478 orders have a delivered status, representing 97.02% of all orders.
+
+5. Comparing the first and last available months, order volume changed by 0.00%.
+
+6. Comparing the first and last available months, revenue changed by 133.77%.
+
+7. Among orders with both actual and estimated delivery dates, 8.11% were delivered after the estimated date.
+
+8. Average delivery variance versus the estimated date was -11.18 days.
+
